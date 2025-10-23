@@ -1,1 +1,2 @@
 # UrlShortener
+Auto feature updated
